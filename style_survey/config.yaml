@@ -1,0 +1,65 @@
+years: [2024, 2025, 2026]
+seed: 20261125
+
+openalex:
+  mailto: shuai.liu@khm.de
+  base_url: https://api.openalex.org
+
+llm:
+  provider: deepseek
+  base_url: https://api.deepseek.com
+  # 按 DeepSeek 后台里 Flash 模型的实际名称填写；不得改成 Pro
+  model: DEEPSEEK_FLASH_MODEL_NAME_TBD
+  api_key_env: DEEPSEEK_API_KEY
+  cost_log: logs/llm_cost.csv
+  # 累计费用超过告警线就停下等人工确认
+  cost_alert_usd: 20
+
+fetch:
+  min_interval_seconds: 2
+  # 这两个站只下载入选论文的开放全文，间隔更长；遇到 403 或验证页即停止并记录，不绕过
+  restricted_domains:
+    dl.acm.org: 10
+    ieeexplore.ieee.org: 10
+    dl.digra.org: 10
+    www.isea-symposium-archives.org: 20
+  user_agent: "style-survey research crawler (mailto:shuai.liu@khm.de)"
+
+venues:
+  CHI:
+    openalex_source: S4363607743
+    game_filter: true
+  FDG:
+    openalex_source: [S7407087621, S4306418448]
+    game_filter: false
+  CHI PLAY:
+    openalex_source: [S4210183893, S4306417687]
+    pacmhci_issue: CHI PLAY
+    game_filter: false
+  UIST:
+    openalex_source: S7407087746
+    game_filter: true
+  IEEE ToG:
+    openalex_source: S4210224842
+    game_filter: false
+  DiGRA:
+    openalex_source: S4306418196
+    library: https://dl.digra.org
+    game_filter: false
+  ISEA:
+    openalex_source: S7407106280
+    archive: https://isea-archives.siggraph.org
+    game_filter: false
+
+sampling:
+  max_per_venue_type: 10
+  min_group_size: 3
+  pilot_per_type: 6
+
+consensus:
+  consensus_min: 0.70
+  common_min: 0.40
+
+agreement:
+  kappa_min: 0.6
+  max_revision_rounds: 2
