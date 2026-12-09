@@ -1,8 +1,12 @@
 .venv/
 __pycache__/
+.DS_Store
 data/pdf/
 data/tei/
 data/sections/
 data/self/
 data/raw/
 .env
+review/**/*.pdf
+review/pilot_pdfs/
+review/pilot_by_title/

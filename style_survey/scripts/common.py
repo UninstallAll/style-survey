@@ -21,12 +21,13 @@ _session.headers["User-Agent"] = CONFIG["fetch"]["user_agent"]
 def polite_get(url: str, params: dict | None = None, retries: int = 4, **kwargs) -> requests.Response:
     domain = urlparse(url).netloc
     interval = CONFIG["fetch"]["restricted_domains"].get(domain, CONFIG["fetch"]["min_interval_seconds"])
+    timeout = kwargs.pop("timeout", 60)
     for attempt in range(retries):
         wait = _last_request.get(domain, 0) + interval - time.time()
         if wait > 0:
             time.sleep(wait)
         _last_request[domain] = time.time()
-        response = _session.get(url, params=params, timeout=60, **kwargs)
+        response = _session.get(url, params=params, timeout=timeout, **kwargs)
         if response.status_code in (429, 500, 502, 503, 504):
             time.sleep(interval * 2 ** (attempt + 1))
             continue

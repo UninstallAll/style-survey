@@ -8,8 +8,8 @@ openalex:
 llm:
   provider: deepseek
   base_url: https://api.deepseek.com
-  # 按 DeepSeek 后台里 Flash 模型的实际名称填写；不得改成 Pro
-  model: DEEPSEEK_FLASH_MODEL_NAME_TBD
+  # 模型列表里的 Flash；不得改成 deepseek-v4-pro
+  model: deepseek-flash
   api_key_env: DEEPSEEK_API_KEY
   cost_log: logs/llm_cost.csv
   # 累计费用超过告警线就停下等人工确认
@@ -22,6 +22,7 @@ fetch:
     dl.acm.org: 10
     ieeexplore.ieee.org: 10
     dl.digra.org: 10
+    arxiv.org: 15
     www.isea-symposium-archives.org: 20
   user_agent: "style-survey research crawler (mailto:shuai.liu@khm.de)"
 
@@ -63,3 +64,14 @@ consensus:
 agreement:
   kappa_min: 0.6
   max_revision_rounds: 2
+
+# CHI 审稿里和写法有关的几项目标。只把通过一致性检验的指标归进去。
+adr:
+  正确性:
+    - intro_claim_cited_ratio
+  重要性:
+    - design_implications_present
+    - discussion_beyond_games
+  清晰度:
+    - abbreviation_expanded_ratio
+    - game_term_explained_ratio

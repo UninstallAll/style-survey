@@ -1,0 +1,493 @@
+﻿row,paper_id,dimension,unit_id,llm_value,human_value,corrected_value
+14,W4406785335,intro_claims,s1,claim=False;cited=True,N,claim=True;cited=True
+18,W4406785335,intro_claims,s5,claim=False;cited=False,N,claim=True;cited=True
+19,W4406785335,intro_claims,s6,claim=False;cited=False,N,claim=True;cited=True
+40,W4406785335,contribution_audience,,游戏研究者、HCI研究者、开发者或设计师,N,HCI研究者、开发者或设计师
+44,W4406785335,method_report,基线,没有,N,有
+45,W4406785335,method_report,评估指标,没有,N,有
+46,W4406785335,method_report,评估设置,没有,N,有
+52,W4406785335,named_framework,,"{""present"": ""有"", ""name"": ""Toyteller"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""没有"", ""compared"": ""有"", ""boundary"": ""有""}",N,"{""present"": ""有"", ""name"": ""Toyteller"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""有"", ""compared"": ""有"", ""boundary"": ""有""}"
+58,W4406785335,game_intro,,missing,N/A,
+60,W4406785335,game_terms,Toyteller,不解释,N,括注
+114,W7154135131,related_gap,,没有,N,有
+115,W7154135131,closest_work,,missing,N,问题
+123,W7154135131,method_report,案例的选择理由,没有,N,有
+124,W7154135131,results_report,论证如何推进,按技能层级分类归纳证据,N,有
+133,W7154135131,discussion_moves,p9,其他,N/A,
+135,W7154135131,design_implications,count,0,N,大于0（Figure 14 设计空间，具体条数文本无法确定）
+136,W7154135131,game_cases,,"{""kind"": ""missing"", ""count"": 0, ""titles"": """"}",N,"{""kind"": ""泛指"", ""count"": 0, ""titles"": """"}"
+137,W7154135131,game_intro,,missing,N/A,
+141,W7154135131,game_terms,PRISMA,不解释,N,括注
+145,W7154135131,limitations_impact,,"{""count"": 3, ""with_impact"": 0, ""with_response"": 0}",N,"{""count"": 3, ""with_impact"": 3, ""with_response"": 2}"
+146,W4396832338,title_form,,名词短语,N,系统名加副标题
+180,W4396832338,rq_form,引言末段，在“我们开展了两个在线研究（𝑛 1 =117 和 𝑛 2 =121）……”之后,目标陈述,N,显式编号
+181,W4396832338,related_organization,,没有相关工作,N,按主题
+182,W4396832338,related_gap,,missing,N,有
+183,W4396832338,closest_work,,没有,N,方法
+186,W4396832338,method_report,设计过程的记录,没有,N,部分
+188,W4396832338,method_report,作品呈现方式,部分,N,有
+190,W4396832338,results_report,论证如何推进,部分,N,有
+208,W4396832338,game_intro,,missing,N/A,
+210,W4396832338,game_terms,flanker task,括注,N,不解释
+211,W4396832338,game_terms,stop-signal task,括注,N,不解释
+218,W4396832338,game_terms,decision-making under ambiguity,不解释,N,整句定义
+225,W4396832338,limitations_impact,,"{""count"": 2, ""with_impact"": 2, ""with_response"": 1}",N,"{""count"": 6, ""with_impact"": 3, ""with_response"": 2}"
+227,W7154134327,abstract_moves,s1,背景,N/A,
+228,W7154134327,abstract_moves,s2,结果,N/A,
+229,W7154134327,abstract_moves,s3,结果,N/A,
+230,W7154134327,abstract_moves,s4,结果,N/A,
+231,W7154134327,abstract_moves,s5,贡献或意义,N/A,
+232,W7154134327,abstract_moves,s6,方法,N/A,
+262,W7154134327,intro_claims,s17,claim=True;cited=False,N,claim=False;cited=False
+266,W7154134327,rq_form,Introduction,目标陈述,N,显式编号
+268,W7154134327,related_gap,,部分,N,有
+269,W7154134327,closest_work,,没有,N,对象
+274,W7154134327,method_report,招募方式,部分,N,有
+275,W7154134327,method_report,样本描述,部分,N,有
+279,W7154134327,method_report,编码人数与一致性或反思,没有,N,有
+280,W7154134327,method_report,作者立场,没有,N,有
+281,W7154134327,results_report,论点引语分析完整,没有,N,有
+282,W7154134327,results_report,引语后有分析,没有,N,有
+286,W7154134327,results_report,论证如何推进,先呈现实质发现与描述统计，再将情感类别与既有欣快感文献对照，最后用定量相关分析佐证,N,有
+289,W7154134327,discussion_moves,p3,其他,N,理论意义
+295,W7154134327,game_cases,,"{""kind"": ""商业游戏"", ""count"": 1, ""titles"": ""Fields of Mistria""}",N,"{""kind"": ""商业游戏"", ""count"": 14, ""titles"": ""Fields of Mistria; The Sims; Baldur's Gate 3; Cyberpunk 2077; Animal Crossing: New Horizons; Minecraft; Spiritfarer; Hollow Knight; Kirby; Overwatch 2; Cosmic Wheel Sisterhood; Pokémon; Stardew Valley; Immortal Taoist""}"
+296,W7154134327,game_intro,,missing,N/A,
+300,W7154134327,game_terms,Game mechanics,整句定义,N,括注
+301,W7154134327,game_terms,player representation,整句定义,N,括注
+307,W7154134327,limitations_impact,,"{""count"": 6, ""with_impact"": 0, ""with_response"": 0}",N,"{""count"": 6, ""with_impact"": 3, ""with_response"": 5}"
+309,W4403334197,abstract_moves,s1,背景,N/A,
+325,W4403334197,intro_claims,s11,claim=True;cited=False,N,claim=False;cited=False
+332,W4403334197,intro_claims,s18,claim=True;cited=False,N,claim=False;cited=False
+336,W4403334197,related_organization,,没有相关工作,N,按主题
+337,W4403334197,related_gap,,没有,N,有
+338,W4403334197,closest_work,,结果,N,方法
+341,W4403334197,method_report,系统架构图,部分,N,有
+344,W4403334197,method_report,基线,没有,N,有
+345,W4403334197,method_report,评估指标,没有,N,有
+346,W4403334197,method_report,评估设置,没有,N,有
+354,W4403334197,named_framework,,"{""present"": ""有"", ""name"": ""MobilePoser"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""没有"", ""compared"": ""有"", ""boundary"": ""有""}",N,"{""present"": ""有"", ""name"": ""MobilePoser"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""有"", ""compared"": ""有"", ""boundary"": ""有""}"
+356,W4403334197,game_cases,,"{""kind"": ""泛指"", ""count"": 0, ""titles"": """"}",N,"{""kind"": ""自制游戏"", ""count"": 1, ""titles"": """"}"
+357,W4403334197,game_intro,,missing,N/A,
+362,W4403334197,game_terms,bi-LSTM,不解释,N,括注
+369,W4414711124,abstract_moves,s1,目标,N/A,
+370,W4414711124,abstract_moves,s2,方法,N/A,
+371,W4414711124,abstract_moves,s3,背景,N/A,
+376,W4414711124,intro_moves,p4,研究问题,N,方法概述
+394,W4414711124,intro_claims,s15,claim=True;cited=False,N,claim=False;cited=False
+395,W4414711124,intro_claims,s16,claim=True;cited=False,N,claim=False;cited=False
+402,W4414711124,related_gap,,部分,N,有
+403,W4414711124,closest_work,,没有,N,方法
+408,W4414711124,method_report,系统架构图,没有,N,有
+424,W4414711124,named_framework,,"{""present"": ""有"", ""name"": ""Branch Explorer"", ""dimensions"": """", ""defined"": ""没有"", ""diagram"": ""没有"", ""compared"": ""没有"", ""boundary"": ""没有""}",N,"{""present"": ""有"", ""name"": ""Branch Explorer"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""有"", ""compared"": ""有"", ""boundary"": ""没有""}"
+429,W4414711124,game_intro,,missing,N/A,
+434,W4414711124,game_terms,branching narratives,整句定义,N,括注
+437,W4414711124,game_terms,Coherent Narration Generation,整句定义,N,括注
+441,W4415306585,abstract_moves,,missing,N/A,
+442,W4415306585,abstract_numbers,,missing,N,没有
+475,W4415306585,contribution_audience,,游戏研究者、HCI研究者、开发者或设计师,N,HCI研究者、开发者或设计师
+480,W4415306585,method_report,效果量和置信区间,没有,N,部分
+484,W4415306585,results_report,论证如何推进,先描述心理测量函数与阈值提取方法，再报告参与者敏感性结果及二次多项式拟合，最后转向视觉舒适度多 session 研究并说明统计模型,N,有
+493,W4415306585,game_cases,,"{""kind"": ""商业游戏"", ""count"": 1, ""titles"": """"}",N,"{""kind"": ""商业游戏"", ""count"": 1, ""titles"": ""Cubism""}"
+494,W4415306585,game_intro,,missing,N/A,
+504,W4415306585,game_terms,Cubism,整句定义,N,括注
+507,W4415306585,game_terms,SSQ,不解释,N,括注
+508,W4415306585,game_terms,MISC,不解释,N,括注
+527,W4410237453,intro_claims,s4,claim=False;cited=False,N/A,
+537,W4410237453,intro_claims,s14,claim=True;cited=False,N,claim=False;cited=False
+538,W4410237453,intro_claims,s15,claim=True;cited=False,N,claim=False;cited=False
+539,W4410237453,intro_claims,s16,claim=True;cited=False,N,claim=False;cited=False
+540,W4410237453,intro_claims,s17,claim=True;cited=False,N,claim=False;cited=False
+545,W4410237453,related_organization,,missing,N,按主题
+546,W4410237453,related_gap,,没有,N,有
+549,W4410237453,contribution_audience,,游戏研究者、HCI研究者,N,游戏研究者
+550,W4410237453,method_report,,missing,N,有
+559,W4410237453,game_cases,,"{""kind"": ""generic"", ""count"": 0, ""titles"": """"}",N,"{""kind"": ""泛指"", ""count"": 0, ""titles"": """"}"
+560,W4410237453,game_intro,,missing,N/A,
+562,W4410237453,game_terms,PCG,不解释,N,括注
+569,W4410237453,game_terms,quality diversity,不解释,N,整句定义
+571,W4410237453,limitations_impact,,"{""count"": 0, ""with_impact"": 0, ""with_response"": 0}",N,"{""count"": 2, ""with_impact"": 1, ""with_response"": 1}"
+601,W4400361364,intro_claims,s15,claim=False;cited=False,N,claim=True;cited=False
+602,W4400361364,intro_claims,s16,claim=True;cited=False,N,claim=False;cited=False
+603,W4400361364,intro_claims,s17,claim=True;cited=False,N,claim=False;cited=False
+608,W4400361364,related_organization,,missing,N,按主题
+609,W4400361364,related_gap,,missing,N,有
+610,W4400361364,closest_work,,missing,N,问题
+614,W4400361364,contribution_audience,,游戏研究者、HCI研究者,N,游戏研究者
+617,W4400361364,method_report,案例的选择理由,没有,N,有
+637,W4400361364,game_cases,,"{""kind"": ""commercial_and_custom"", ""count"": 4, ""titles"": ""游戏类型与评估方法""}",N,"{""kind"": ""商业游戏"", ""count"": 4, ""titles"": ""Valheim; Dwarf Fortress; Diablo 4; Starfield""}"
+638,W4400361364,game_intro,,missing,N/A,
+645,W4400361364,limitations_impact,,"{""count"": 0, ""with_impact"": 0, ""with_response"": 0}",N,"{""count"": 3, ""with_impact"": 3, ""with_response"": 3}"
+646,W4400361513,title_form,,名词短语,N,系统名加副标题
+668,W4400361513,intro_claims,s11,claim=False;cited=False,N,claim=True;cited=False
+679,W4400361513,related_organization,,没有相关工作,N,按主题
+680,W4400361513,related_gap,,没有,N,有
+681,W4400361513,closest_work,,missing,N,问题
+686,W4400361513,method_report,作品呈现方式,部分,N,有
+688,W4400361513,results_report,论证如何推进,部分,N,有
+697,W4400361513,game_intro,,missing,N/A,
+699,W4400361513,game_terms,,没有列出,N/A,
+701,W4400361513,limitations_impact,,"{""count"": 3, ""with_impact"": 1, ""with_response"": 3}",N,"{""count"": 3, ""with_impact"": 2, ""with_response"": 3}"
+743,W4410237051,related_gap,,没有,N,有
+744,W4410237051,closest_work,,missing,N,对象
+749,W4410237051,method_report,样本量依据,没有,N,有
+750,W4410237051,method_report,测量工具及信效度,部分,N,有
+751,W4410237051,method_report,统计方法,没有,N,有
+752,W4410237051,method_report,效果量和置信区间,没有,N,部分
+756,W4410237051,results_report,论证如何推进,方式：先报告功效分析与数据分析方法，再陈述结果引用表格，未按研究问题或假设逐一推进,N,部分
+770,W4410237051,game_cases,,"{""type"": ""json_object"", ""kind"": ""自制游戏"", ""count"": 1, ""titles"": ""Game Design""}",N,"{""kind"": ""自制游戏"", ""count"": 1, ""titles"": """"}"
+771,W4410237051,game_intro,,missing,N/A,
+776,W4410237051,game_terms,Visual clarity,整句定义,N,括注
+780,W4410237051,limitations_impact,,"{""count"": 4, ""with_impact"": 0, ""with_response"": 4}",N,"{""count"": 3, ""with_impact"": 3, ""with_response"": 3}"
+805,W7162004637,related_organization,,missing,N,按主题
+806,W7162004637,related_gap,,missing,N,有
+807,W7162004637,closest_work,,missing,N,方法
+809,W7162004637,contribution_audience,,游戏研究者、HCI研究者、开发者或设计师,N,游戏研究者、开发者或设计师
+810,W7162004637,method_report,系统架构图,没有,N,有
+814,W7162004637,method_report,评估指标,没有,N,有
+815,W7162004637,method_report,评估设置,没有,N,有
+816,W7162004637,results_report,,missing,N,有
+829,W7162004637,named_framework,,"{""present"": ""有"", ""name"": ""DefameLM"", ""dimensions"": """", ""defined"": ""没有"", ""diagram"": ""没有"", ""compared"": ""没有"", ""boundary"": """"}",N,"{""present"": ""有"", ""name"": ""DefameLM"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""有"", ""compared"": ""有"", ""boundary"": ""没有""}"
+832,W7162004637,game_intro,,missing,N/A,
+835,W7162004637,game_terms,SLMs,不解释,N,括注
+839,W7162004637,game_terms,DAG,不解释,N,括注
+856,W7171628014,intro_claims,s4,claim=True;cited=False,N,claim=False;cited=False
+858,W7171628014,rq_form,Introduction,目标陈述,N,显式编号
+860,W7171628014,related_gap,,部分,N,有
+861,W7171628014,closest_work,,missing,N,没有
+865,W7171628014,method_report,样本描述,部分,N,有
+866,W7171628014,method_report,伦理审批,没有,N,有
+868,W7171628014,method_report,分析方法及其引用,部分,N,有
+869,W7171628014,method_report,编码人数与一致性或反思,没有,N,部分
+871,W7171628014,results_report,论点引语分析完整,没有,N,有
+872,W7171628014,results_report,引语后有分析,没有,N,有
+874,W7171628014,results_report,主题如何命名,部分,N,有
+875,W7171628014,results_report,小样本如何定位,部分,N,有
+876,W7171628014,results_report,论证如何推进,先说明主题分析方法的取向与适用性，再叙述编码与主题生成过程，最后以设计张力为框架归纳设计原则并指出设计者假设与用户需求的错位,N,有
+893,W7171628014,game_cases,,"{""kind"": ""自制游戏"", ""count"": 1, ""titles"": """"}",N,"{""kind"": ""自制游戏"", ""count"": 1, ""titles"": ""TeachQuest""}"
+894,W7171628014,game_intro,,missing,N/A,
+899,W7171628014,game_terms,thematic analysis,括注,N,整句定义
+901,W7171628014,limitations_impact,,"{""count"": 4, ""with_impact"": 0, ""with_response"": 1}",N,"{""count"": 2, ""with_impact"": 1, ""with_response"": 2}"
+934,W4400703143,intro_claims,s10,claim=False;cited=False,N,claim=True;cited=True
+937,W4400703143,intro_claims,s13,claim=False;cited=False,N/A,
+938,W4400703143,intro_claims,s14,claim=False;cited=True,N,claim=True;cited=True
+946,W4400703143,related_organization,,没有相关工作,N,按主题
+948,W4400703143,closest_work,,missing,N,问题
+953,W4400703143,method_report,招募方式,missing,N,有
+954,W4400703143,method_report,样本描述,missing,N,有
+955,W4400703143,method_report,伦理审批,missing,N,有
+956,W4400703143,method_report,数据收集方式,missing,N,有
+957,W4400703143,method_report,分析方法及其引用,missing,N,有
+958,W4400703143,method_report,编码人数与一致性或反思,missing,N,有
+959,W4400703143,method_report,作者立场,没有,N,有
+960,W4400703143,results_report,论点引语分析完整,没有,N,有
+961,W4400703143,results_report,引语后有分析,没有,N,有
+963,W4400703143,results_report,主题如何命名,通过团队共识并参照原始引语与文献反复讨论确定主题名称,N,有
+964,W4400703143,results_report,小样本如何定位,没有,N,有
+983,W4400703143,game_intro,,missing,N/A,
+985,W4400703143,game_terms,Exergaming,appositive phrase (parenthetical definition),N,括注
+986,W4400703143,game_terms,exergame,full-sentence definition,N,整句定义
+988,W4400703143,limitations_impact,,"{""count"": 5, ""with_impact"": 0, ""with_response"": 0}",N,"{""count"": 5, ""with_impact"": 4, ""with_response"": 2}"
+989,W4414836377,title_form,,陈述句,N,名词短语
+1004,W4414836377,intro_claims,s3,claim=True;cited=False,N,claim=True;cited=True
+1005,W4414836377,intro_claims,s4,claim=True;cited=False,N,claim=True;cited=True
+1007,W4414836377,rq_form,,没有,N,目标陈述
+1010,W4414836377,closest_work,,结果,N,数据
+1011,W4414836377,contributions,count,0,N,5
+1016,W4414836377,method_report,基线,没有,N,有
+1017,W4414836377,method_report,评估指标,部分,N,有
+1022,W4414836377,named_framework,,"{""present"": ""有"", ""name"": ""federated learning based predictor"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""没有"", ""compared"": ""没有"", ""boundary"": ""没有""}",N,"{""present"": ""有"", ""name"": ""federated learning based predictor"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""有"", ""compared"": ""有"", ""boundary"": ""没有""}"
+1024,W4414836377,game_cases,,"{""kind"": ""泛指"", ""count"": 0, ""titles"": """"}",N,"{""kind"": ""商业游戏"", ""count"": 835, ""titles"": """"}"
+1025,W4414836377,game_intro,,missing,N/A,
+1030,W4414836377,game_terms,LKK,不解释,N,括注
+1033,W7221265479,title_form,,陈述句,N,名词短语
+1059,W7221265479,intro_claims,s14,claim=True;cited=False,N,claim=False;cited=False
+1060,W7221265479,intro_claims,s15,claim=True;cited=False,N,claim=False;cited=False
+1061,W7221265479,intro_claims,s16,claim=True;cited=False,N,claim=False;cited=False
+1062,W7221265479,intro_claims,s17,claim=True;cited=False,N,claim=False;cited=False
+1063,W7221265479,intro_claims,s18,claim=True;cited=False,N,claim=False;cited=False
+1077,W7221265479,method_report,统计方法,没有,N,有
+1078,W7221265479,method_report,效果量和置信区间,没有,N,部分
+1081,W7221265479,results_report,统计报告格式,部分,N,有
+1092,W7221265479,game_cases,,"{""kind"": ""商业游戏"", ""count"": 2, ""titles"": """"}",N,"{""kind"": ""商业游戏"", ""count"": 3, ""titles"": ""Roblox Jailbreak; Roblox Adopt Me; Marvel Strike Force""}"
+1093,W7221265479,game_intro,,missing,N/A,
+1097,W7221265479,game_terms,grind,括注,N,不解释
+1101,W7221265479,game_terms,dark design,括注,N,不解释
+1104,W7221265479,game_terms,IGD,不解释,N,括注
+1107,W7129046071,title_form,,名词短语,N,系统名加副标题
+1108,W7129046071,abstract_moves,,missing,N/A,
+1109,W7129046071,abstract_numbers,,没有,N,有
+1131,W7129046071,intro_claims,s10,claim=True;cited=False,N,claim=False;cited=False
+1132,W7129046071,intro_claims,s11,claim=True;cited=False,N,claim=False;cited=False
+1139,W7129046071,intro_claims,s18,claim=True;cited=False,N,claim=False;cited=False
+1140,W7129046071,intro_claims,s19,claim=True;cited=False,N,claim=False;cited=False
+1143,W7129046071,related_organization,,missing,N,按主题
+1144,W7129046071,related_gap,,missing,N,有
+1145,W7129046071,closest_work,,没有,N,方法
+1151,W7129046071,method_report,系统架构图,部分,N,有
+1153,W7129046071,method_report,可复现信息,没有,N,有
+1162,W7129046071,named_framework,,"{""present"": ""有"", ""name"": ""Reflection at Design Actualization (RDA)"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""没有"", ""compared"": ""有"", ""boundary"": ""有""}",N,"{""present"": ""有"", ""name"": ""Reflection at Design Actualization (RDA)"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""有"", ""compared"": ""有"", ""boundary"": ""有""}"
+1164,W7129046071,game_cases,,"{""kind"": ""missing"", ""count"": 0, ""titles"": """"}",N,"{""kind"": ""自制游戏"", ""count"": 3, ""titles"": """"}"
+1165,W7129046071,game_intro,,missing,N/A,
+1169,W7129046071,game_terms,RDA,不解释,N,括注
+1176,W7202203020,abstract_moves,s1,missing,N,问题或缺口
+1177,W7202203020,abstract_moves,s2,贡献或意义,N/A,
+1179,W7202203020,intro_moves,,missing,N/A,
+1180,W7202203020,intro_claims,,missing,N/A,
+1181,W7202203020,rq_form,,missing,N,目标陈述
+1183,W7202203020,related_gap,,missing,N,有
+1185,W7202203020,contributions,,missing,N/A,
+1186,W7202203020,contribution_audience,,missing,N,玩家、开发者或设计师
+1188,W7202203020,method_report,核心概念的定义,部分,N,有
+1190,W7202203020,results_report,,missing,N,部分
+1192,W7202203020,named_framework,,"{""present"": ""有"", ""name"": ""EPS framework"", ""dimensions"": ""strategy, tactics, tasks, actions, operations"", ""defined"": ""有"", ""diagram"": ""没有"", ""compared"": ""没有"", ""boundary"": ""有""}",N,"{""present"": ""有"", ""name"": ""EPS framework"", ""dimensions"": ""strategy, tactics, tasks, actions, operations"", ""defined"": ""有"", ""diagram"": ""有"", ""compared"": ""没有"", ""boundary"": ""有""}"
+1196,W7202203020,game_cases,,"{""type"": ""json_object"", ""kind"": ""泛指"", ""count"": 0, ""titles"": """"}",N,"{""kind"": ""商业游戏"", ""count"": 1, ""titles"": ""League of Legends""}"
+1197,W7202203020,game_intro,,missing,N/A,
+1204,W7202203020,limitations_impact,,"{""count"": 0, ""with_impact"": 0, ""with_response"": 0}",N,"{""count"": 1, ""with_impact"": 1, ""with_response"": 1}"
+1213,W4402508150,intro_moves,p2,指出缺口,N,研究目标
+1217,W4402508150,intro_claims,s1,claim=False;cited=False,N,claim=True;cited=False
+1218,W4402508150,intro_claims,s2,claim=False;cited=False,N,claim=True;cited=False
+1223,W4402508150,intro_claims,s7,claim=False;cited=False,N,claim=True;cited=False
+1224,W4402508150,intro_claims,s8,claim=False;cited=False,N,claim=True;cited=False
+1225,W4402508150,intro_claims,s9,claim=False;cited=False,N,claim=True;cited=False
+1238,W4402508150,related_organization,,missing,N,按主题
+1239,W4402508150,related_gap,,missing,N,有
+1240,W4402508150,closest_work,,missing,N,方法
+1244,W4402508150,contribution_audience,,游戏研究者、HCI研究者、开发者或设计师,N,游戏研究者、开发者或设计师
+1247,W4402508150,method_report,案例的选择理由,部分,N,有
+1248,W4402508150,results_report,,missing,N/A,
+1262,W4402508150,game_intro,,missing,N/A,
+1271,W4402508150,limitations_impact,,"{""count"": 6, ""with_impact"": 3, ""with_response"": 3}",N,"{""count"": 1, ""with_impact"": 0, ""with_response"": 1}"
+1284,W4396531193,intro_moves,,missing,N/A,
+1285,W4396531193,intro_claims,,missing,N/A,
+1286,W4396531193,rq_form,,missing,N,目标陈述
+1287,W4396531193,related_organization,,按主题,N,按方法
+1288,W4396531193,related_gap,,没有,N,有
+1289,W4396531193,closest_work,,missing,N,问题
+1290,W4396531193,contributions,,missing,N/A,
+1291,W4396531193,contribution_audience,,missing,N,游戏研究者
+1295,W4396531193,method_report,基线,没有,N,有
+1296,W4396531193,method_report,评估指标,没有,N,有
+1297,W4396531193,method_report,评估设置,没有,N,有
+1298,W4396531193,results_report,,missing,N,有
+1303,W4396531193,discussion_moves,p5,其他,N/A,
+1304,W4396531193,named_framework,,"{""present"": ""有"", ""name"": ""MiniZero, progressive simulation"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""没有"", ""compared"": ""有"", ""boundary"": ""没有""}",N,"{""present"": ""有"", ""name"": ""MiniZero, progressive simulation"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""有"", ""compared"": ""有"", ""boundary"": ""没有""}"
+1306,W4396531193,game_cases,,"{""kind"": ""commercial"", ""count"": 0, ""titles"": """"}",N,"{""kind"": ""商业游戏"", ""count"": 59, ""titles"": ""9x9 Go; 8x8 Othello; 57 Atari games""}"
+1307,W4396531193,game_intro,,missing,N/A,
+1309,W4396531193,game_terms,MCTS,不解释,N,整句定义
+1311,W4396531193,game_terms,residual blocks,括注,N,不解释
+1312,W4396531193,game_terms,policy head,不解释,N,整句定义
+1313,W4396531193,game_terms,value head,不解释,N,整句定义
+1314,W4396531193,game_terms,self-play,不解释,N,整句定义
+1321,W4396531193,limitations_impact,,"{""count"": 2, ""with_impact"": 0, ""with_response"": 0}",N,"{""count"": 2, ""with_impact"": 1, ""with_response"": 1}"
+1343,W4404307216,intro_claims,s10,claim=True;cited=True,N/A,
+1352,W4404307216,related_organization,,按方法,N,按主题
+1353,W4404307216,related_gap,,没有,N,部分
+1354,W4404307216,closest_work,,missing,N,没有
+1358,W4404307216,contribution_audience,,游戏研究者、HCI研究者、开发者或设计师,N,游戏研究者、开发者或设计师
+1359,W4404307216,method_report,,missing,N,有
+1360,W4404307216,results_report,,missing,N,有
+1373,W4404307216,named_framework,,"{""present"": ""有"", ""name"": ""PMAT"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""没有"", ""compared"": ""有"", ""boundary"": ""没有""}",N,"{""present"": ""有"", ""name"": ""D-PMAT"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""没有"", ""compared"": ""有"", ""boundary"": ""没有""}"
+1378,W4404307216,game_intro,,missing,N/A,
+1384,W4404307216,game_terms,FPS,不解释,N,括注
+1390,W4404307216,game_terms,D-PMAT,不解释,N,整句定义
+1392,W4404307216,limitations_impact,,"{""count"": 4, ""with_impact"": 0, ""with_response"": 0}",N,"{""count"": 4, ""with_impact"": 3, ""with_response"": 3}"
+1430,W4399759006,related_gap,,部分,N,有
+1431,W4399759006,closest_work,,没有,N,对象
+1433,W4399759006,contribution_audience,,游戏研究者、HCI研究者、开发者或设计师、玩家,N,没有写明
+1436,W4399759006,method_report,作品呈现方式,部分,N,有
+1443,W4399759006,game_cases,,"{""kind"": ""self-made"", ""count"": 1, ""titles"": ""THE GREENMATE GAME""}",N,"{""kind"": ""自制游戏"", ""count"": 1, ""titles"": ""GreenMate""}"
+1444,W4399759006,game_intro,,missing,N/A,
+1452,W4399759006,limitations_impact,,"{""count"": 1, ""with_impact"": 0, ""with_response"": 0}",N,"{""count"": 0, ""with_impact"": 0, ""with_response"": 0}"
+1491,W4413267228,rq_form,I. INTRODUCTION 末段,目标陈述,N,假设
+1492,W4413267228,related_organization,,没有相关工作,N,按主题
+1493,W4413267228,related_gap,,没有,N,有
+1494,W4413267228,closest_work,,没有,N,问题
+1497,W4413267228,method_report,实验设计,部分,N,有
+1500,W4413267228,method_report,统计方法,部分,N,有
+1501,W4413267228,method_report,效果量和置信区间,没有,N,部分
+1517,W4413267228,game_intro,,missing,N/A,
+1529,W4413267228,limitations_impact,,"{""count"": 5, ""with_impact"": 0, ""with_response"": 0}",N,"{""count"": 5, ""with_impact"": 4, ""with_response"": 4}"
+1531,W7130730656,abstract_moves,,missing,N/A,
+1532,W7130730656,abstract_numbers,,missing,N/A,
+1533,W7130730656,intro_moves,,missing,N/A,
+1534,W7130730656,intro_claims,,missing,N/A,
+1535,W7130730656,rq_form,,missing,N/A,
+1536,W7130730656,related_organization,,missing,N/A,
+1537,W7130730656,related_gap,,missing,N/A,
+1538,W7130730656,closest_work,,missing,N/A,
+1539,W7130730656,contributions,,missing,N/A,
+1540,W7130730656,contribution_audience,,missing,N/A,
+1541,W7130730656,method_report,,missing,N/A,
+1542,W7130730656,results_report,,missing,N/A,
+1543,W7130730656,discussion_moves,,missing,N/A,
+1544,W7130730656,named_framework,,missing,N/A,
+1545,W7130730656,design_implications,,missing,N/A,
+1546,W7130730656,game_cases,,"{""kind"": ""missing"", ""count"": 0, ""titles"": """"}",N/A,
+1547,W7130730656,game_intro,,missing,N/A,
+1548,W7130730656,ludography,,没有,N/A,
+1549,W7130730656,game_terms,,没有列出,N/A,
+1550,W7130730656,claim_strength,,missing,N/A,
+1551,W7130730656,limitations_impact,,missing,N/A,
+1579,digra:2215,intro_claims,s14,claim=False;cited=False,N,claim=True;cited=False
+1586,digra:2215,rq_form,INTRODUCTION 末尾,目标陈述,N,显式编号
+1609,digra:2215,named_framework,,"{""present"": ""有"", ""name"": ""Acculturative Game Design (AGD) Framework"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""没有"", ""compared"": ""没有"", ""boundary"": ""没有""}",N,"{""present"": ""有"", ""name"": ""Acculturative Game Design (AGD) Framework"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""有"", ""compared"": ""没有"", ""boundary"": ""没有""}"
+1610,digra:2215,design_implications,count,0,N,11
+1612,digra:2215,game_intro,,missing,N/A,
+1616,digra:2215,game_terms,acculturative stress,括注式简释,N,括注
+1622,digra:2215,game_terms,Miro board,同位语定义,N,括注
+1625,digra:2215,limitations_impact,,"{""count"": 3, ""with_impact"": 1, ""with_response"": 1}",N,"{""count"": 2, ""with_impact"": 2, ""with_response"": 2}"
+1658,digra:2434,related_organization,,没有相关工作,N,按主题
+1659,digra:2434,related_gap,,部分,N,有
+1660,digra:2434,closest_work,,missing,N,方法
+1664,digra:2434,contribution_audience,,游戏研究者、HCI研究者、开发者或设计师、玩家,N,游戏研究者、HCI研究者、开发者或设计师
+1671,digra:2434,results_report,结果按研究问题或假设组织,有,N,部分
+1673,digra:2434,results_report,论证如何推进,方式：按主题分类质性材料并辅以描述性统计，不使用推断统计,N,有
+1688,digra:2434,game_intro,,missing,N/A,
+1689,digra:2434,ludography,,missing,N,有
+1696,digra:2434,limitations_impact,,"{""count"": 0, ""with_impact"": 0, ""with_response"": 0}",N,"{""count"": 4, ""with_impact"": 4, ""with_response"": 2}"
+1698,digra:2445,abstract_moves,s1,贡献或意义,N,目标
+1709,digra:2445,intro_moves,p5,方法概述,N,建立领域
+1716,digra:2445,intro_claims,s6,claim=False;cited=False,N/A,
+1723,digra:2445,intro_claims,s13,claim=True;cited=False,N,claim=False;cited=False
+1736,digra:2445,contribution_audience,,游戏研究者、HCI研究者、开发者或设计师,N,没有写明
+1737,digra:2445,method_report,系统架构图,没有,N,有
+1743,digra:2445,results_report,,missing,N,部分
+1753,digra:2445,game_intro,,missing,N/A,
+1755,digra:2445,game_terms,serious games,不解释,N,整句定义
+1761,digra:2445,game_terms,states,不解释,N,括注
+1762,digra:2445,game_terms,events,不解释,N,括注
+1763,digra:2445,game_terms,actions,不解释,N,括注
+1774,digra:2445,limitations_impact,,"{""count"": 3, ""with_impact"": 0, ""with_response"": 0}",N,"{""count"": 3, ""with_impact"": 1, ""with_response"": 1}"
+1776,digra:2803,abstract_moves,s1,背景,N,目标
+1777,digra:2803,abstract_moves,s2,背景,N/A,
+1787,digra:2803,related_organization,,missing,N,没有相关工作
+1788,digra:2803,related_gap,,missing,N,没有
+1789,digra:2803,closest_work,,missing,N,没有
+1793,digra:2803,method_report,核心概念的定义,部分,N,有
+1795,digra:2803,results_report,,missing,N,有
+1803,digra:2803,game_cases,,"{""kind"": ""商业游戏"", ""count"": 0, ""titles"": """"}",N,"{""kind"": ""商业游戏"", ""count"": 1, ""titles"": ""AI Dungeon""}"
+1804,digra:2803,game_intro,,missing,N/A,
+1815,digra:2803,game_terms,Metis,不解释,N/A,
+1816,digra:2803,game_terms,Techne,不解释,N/A,
+1818,digra:2803,game_terms,symbolic misery,不解释,N,括注
+1828,digra:2837,intro_moves,p2,方法概述,N,建立领域
+1829,digra:2837,intro_moves,p3,方法概述,N,建立领域
+1830,digra:2837,intro_moves,p4,方法概述,N,建立领域
+1831,digra:2837,intro_moves,p5,方法概述,N,建立领域
+1845,digra:2837,intro_claims,s12,claim=False;cited=False,N,claim=True;cited=False
+1846,digra:2837,intro_claims,s13,claim=False;cited=False,N,claim=True;cited=False
+1851,digra:2837,related_organization,,missing,N,按时间
+1852,digra:2837,related_gap,,missing,N,没有
+1853,digra:2837,closest_work,,missing,N,没有
+1855,digra:2837,contribution_audience,,游戏研究者、HCI研究者、开发者或设计师,N,开发者或设计师
+1859,digra:2837,method_report,基线,部分,N,没有
+1862,digra:2837,results_report,,missing,N,没有
+1866,digra:2837,named_framework,,"{""present"": ""没有"", ""name"": """", ""dimensions"": """", ""defined"": ""没有"", ""diagram"": ""没有"", ""compared"": ""没有"", ""boundary"": ""没有""}",N,"{""present"": ""有"", ""name"": ""open dialogue system"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""有"", ""compared"": ""有"", ""boundary"": ""没有""}"
+1869,digra:2837,game_intro,,missing,N/A,
+1873,digra:2837,game_terms,context window,整句定义,N,括注
+1877,digra:2837,game_terms,open dialogue system,不解释,N,整句定义
+1880,digra:2866,title_form,,名词短语,N,引语加副标题
+1892,digra:2866,intro_claims,s2,claim=False;cited=False,N/A,
+1897,digra:2866,intro_claims,s7,claim=False;cited=False,N/A,
+1898,digra:2866,intro_claims,s8,claim=False;cited=False,N,claim=True;cited=False
+1899,digra:2866,intro_claims,s9,claim=True;cited=False,N,claim=False;cited=False
+1900,digra:2866,intro_claims,s10,claim=False;cited=False,N,claim=True;cited=False
+1904,digra:2866,intro_claims,s14,claim=True;cited=False,N,claim=False;cited=False
+1912,digra:2866,related_organization,,missing,N,按主题
+1913,digra:2866,related_gap,,,N,有
+1914,digra:2866,closest_work,,missing,N,问题
+1918,digra:2866,contribution_audience,,游戏研究者、HCI研究者、开发者或设计师,N,游戏研究者、开发者或设计师
+1919,digra:2866,method_report,招募方式,没有,N,有
+1920,digra:2866,method_report,样本描述,没有,N,部分
+1921,digra:2866,method_report,伦理审批,没有,N,有
+1924,digra:2866,method_report,编码人数与一致性或反思,没有,N,有
+1926,digra:2866,results_report,论点引语分析完整,部分,N,有
+1927,digra:2866,results_report,引语后有分析,没有,N,有
+1929,digra:2866,results_report,主题如何命名,直接写出主题名称加括号编号列举,N,有
+1930,digra:2866,results_report,小样本如何定位,没有,N,有
+1931,digra:2866,results_report,论证如何推进,先声明采用反身性立场，再按Braun和Clarke指南列出四个相互关联的主题,N,有
+1944,digra:2866,named_framework,,"{""present"": ""有"", ""name"": ""Glăveanu's Five A's framework"", ""dimensions"": """", ""defined"": ""没有"", ""diagram"": ""没有"", ""compared"": ""没有"", ""boundary"": ""没有""}",N,"{""present"": ""有"", ""name"": ""Glăveanu's Five A's framework"", ""dimensions"": """", ""defined"": ""有"", ""diagram"": ""没有"", ""compared"": ""没有"", ""boundary"": ""没有""}"
+1948,digra:2866,game_cases,,"{""kind"": ""commercial"", ""count"": 1, ""titles"": ""Animal Crossing: New Horizons""}",N,"{""kind"": ""商业游戏"", ""count"": 1, ""titles"": ""Animal Crossing: New Horizons""}"
+1949,digra:2866,game_intro,,missing,N/A,
+1951,digra:2866,game_terms,island tours,括注,N,整句定义
+1955,digra:2866,game_terms,reflexive thematic analysis,整句定义,N,不解释
+1960,digra:2866,limitations_impact,,"{""count"": 4, ""with_impact"": 1, ""with_response"": 0}",N,"{""count"": 4, ""with_impact"": 3, ""with_response"": 3}"
+1968,isea2024:043,abstract_numbers,,有,N,没有
+1991,isea2024:043,related_organization,,missing,N,没有相关工作
+1992,isea2024:043,related_gap,,missing,N,有
+1993,isea2024:043,closest_work,,missing,N,没有
+2000,isea2024:043,results_report,,missing,N,没有
+2005,isea2024:043,game_cases,,"{""kind"": ""自制游戏"", ""count"": 1, ""titles"": """"}",N,"{""kind"": ""missing"", ""count"": 0, ""titles"": """"}"
+2006,isea2024:043,game_intro,,missing,N/A,
+2035,isea2024:111,closest_work,,没有,N,对象
+2037,isea2024:111,contribution_audience,,HCI研究者、开发者或设计师、游戏研究者,N,没有写明
+2038,isea2024:111,method_report,实验设计,没有,N,部分
+2041,isea2024:111,method_report,统计方法,没有,N,有
+2044,isea2024:111,results_report,结果按研究问题或假设组织,部分,N,没有
+2057,isea2024:111,game_cases,,"{""kind"": ""自制游戏"", ""count"": 1, ""titles"": ""Design of Touching Affectivity""}",N,"{""kind"": ""missing"", ""count"": 0, ""titles"": """"}"
+2058,isea2024:111,game_intro,,missing,N/A,
+2086,isea2025:044,related_gap,,missing,N,有
+2089,isea2025:044,contribution_audience,,游戏研究者、HCI研究者、开发者或设计师、艺术家,N,没有写明
+2094,isea2025:044,method_report,评估指标,没有,N,部分
+2096,isea2025:044,results_report,,missing,N,部分
+2101,isea2025:044,game_intro,,missing,N/A,
+2106,isea2025:044,game_terms,digital avatars,整句定义,N,不解释
+2110,isea2025:074,abstract_moves,,missing,N/A,
+2111,isea2025:074,abstract_numbers,,missing,N,有
+2112,isea2025:074,intro_moves,,missing,N/A,
+2113,isea2025:074,intro_claims,,missing,N/A,
+2114,isea2025:074,rq_form,,missing,N,目标陈述
+2115,isea2025:074,related_organization,,missing,N,按主题
+2116,isea2025:074,related_gap,,missing,N,没有
+2117,isea2025:074,closest_work,,missing,N/A,
+2118,isea2025:074,contributions,,missing,N,贡献陈述
+2119,isea2025:074,contribution_audience,,missing,N,没有写明
+2120,isea2025:074,method_report,,missing,N,有
+2121,isea2025:074,results_report,,missing,N,有
+2122,isea2025:074,discussion_moves,,missing,N/A,
+2123,isea2025:074,named_framework,,missing,N/A,
+2124,isea2025:074,design_implications,,missing,N/A,
+2125,isea2025:074,game_cases,,"{""type"": ""json_object"", ""kind"": ""missing"", ""count"": 0, ""titles"": """"}",N,"{""kind"": ""missing"", ""count"": 0, ""titles"": """"}"
+2126,isea2025:074,game_intro,,missing,N/A,
+2128,isea2025:074,game_terms,MISSING,missing,N/A,
+2129,isea2025:074,claim_strength,,missing,N,"{""strong"": 0.1, ""medium"": 0.4, ""cautious"": 0.5}"
+2130,isea2025:074,limitations_impact,,missing,N,"{""count"": 1, ""with_impact"": 1, ""with_response"": 1}"
+2132,isea2025:090,abstract_moves,,missing,N/A,
+2133,isea2025:090,abstract_numbers,,missing,N,没有
+2134,isea2025:090,intro_moves,,missing,N/A,
+2135,isea2025:090,intro_claims,,missing,N/A,
+2136,isea2025:090,rq_form,,missing,N,目标陈述
+2137,isea2025:090,related_organization,,missing,N,没有相关工作
+2138,isea2025:090,related_gap,,missing,N,有
+2139,isea2025:090,closest_work,,missing,N,没有
+2140,isea2025:090,contributions,,missing,N/A,
+2141,isea2025:090,contribution_audience,,missing,N,没有写明
+2142,isea2025:090,method_report,,missing,N,有
+2143,isea2025:090,results_report,,missing,N/A,
+2144,isea2025:090,discussion_moves,,missing,N/A,
+2145,isea2025:090,named_framework,,missing,N,"{""present"": ""没有"", ""name"": """", ""dimensions"": """", ""defined"": ""没有"", ""diagram"": ""没有"", ""compared"": ""没有"", ""boundary"": ""没有""}"
+2146,isea2025:090,design_implications,,missing,N,0
+2148,isea2025:090,game_intro,,missing,N/A,
+2149,isea2025:090,ludography,,missing,N,没有
+2150,isea2025:090,game_terms,rhizomatic,整句定义,N/A,
+2152,isea2025:090,game_terms,band practice,不解释,N,括注
+2153,isea2025:090,game_terms,vague,括注,N/A,
+2154,isea2025:090,game_terms,ambiguity,括注,N,整句定义
+2155,isea2025:090,game_terms,Beats,不解释,N/A,
+2157,isea2025:090,game_terms,Nietzsche,不解释,N/A,
+2158,isea2025:090,claim_strength,,missing,N,"{""strong"": 0.2, ""medium"": 0.4, ""cautious"": 0.4}"
+2159,isea2025:090,limitations_impact,,missing,N,"{""count"": 0, ""with_impact"": 0, ""with_response"": 0}"
+2160,isea2025:124,title_form,,名词短语,N,系统名加副标题
+2166,isea2025:124,abstract_moves,s6,目标,N,贡献或意义
+2167,isea2025:124,abstract_numbers,,有,N,没有
+2171,isea2025:124,intro_moves,p4,方法概述,N,研究目标
+2172,isea2025:124,intro_claims,s1,claim=False;cited=False,N,claim=True;cited=False
+2187,isea2025:124,rq_form,,没有,N,目标陈述
+2188,isea2025:124,related_organization,,按主题,N,按时间
+2190,isea2025:124,closest_work,,missing,N,没有
+2192,isea2025:124,contribution_audience,,游戏研究者、HCI研究者、开发者或设计师、玩家、艺术家,N,没有写明
+2193,isea2025:124,method_report,,missing,N,部分
+2194,isea2025:124,results_report,,missing,N,部分
+2201,isea2025:124,game_cases,,"{""kind"": ""custom-made game"", ""count"": 1, ""titles"": ""Ice-Nine""}",N,"{""kind"": ""missing"", ""count"": 0, ""titles"": """"}"
+2202,isea2025:124,game_intro,,missing,N/A,
+2206,isea2025:124,game_terms,Igloo Core Engine,整句定义,N,括注

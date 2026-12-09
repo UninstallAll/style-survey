@@ -1,0 +1,225 @@
+# 写法编码本。脚本维度由 stage4_metrics.py 计算，模型维度由 stage4_pilot.py 调用。
+# 不适用的论文类型在结果里标 N/A。证据片段不超过 30 词。
+
+groups:
+  A: 整体结构
+  B: 摘要
+  C: 引言
+  D: 相关工作与定位
+  E: 贡献陈述
+  F: 方法报告
+  G: 结果与发现
+  H: 讨论
+  I: 游戏案例
+  J: 术语与可读性
+  K: 论断强度与局限
+
+script:
+  - id: section_sequence
+    group: A
+    applies: all
+    description: 章节顺序，同时保留原始标题和标准段名
+  - id: section_share
+    group: A
+    applies: all
+    description: 各标准段词数和占全文的比例，以及全文词数
+  - id: object_counts
+    group: A
+    applies: all
+    description: 图、表、公式、伪代码的数量。来自 GROBID 的 TEI，没有 TEI 时标 MISSING
+  - id: references
+    group: A
+    applies: all
+    description: 参考文献条数，以及出版年落在论文年份前三年以内的比例
+  - id: intro_citations
+    group: C
+    applies: all
+    description: 引言每段的引用数，以及引言前 500 词里的引用数
+  - id: abbreviations
+    group: J
+    applies: all
+    description: 缩写首次出现的位置，以及首次出现时是否给出全称
+  - id: sentence_length
+    group: J
+    applies: all
+    description: 全文句子的平均词数和中位词数
+  - id: ludography
+    group: I
+    applies: all
+    description: 是否有单独的游戏引用列表。在 PDF 文本里找 Ludography、Games Cited、Game References 这类独立标题。第 1 轮模型标注只有 1 篇正例且漏判，改由脚本判断
+
+llm:
+  - id: title_form
+    group: A
+    applies: all
+    input: title
+    description: 标题形式
+    values: [陈述句, 问句, 引语加副标题, 系统名加副标题, 名词短语]
+  - id: abstract_moves
+    group: B
+    applies: all
+    input: abstract
+    unit: sentence
+    description: 摘要逐句语步
+    values: [背景, 问题或缺口, 目标, 方法, 结果, 贡献或意义]
+  - id: abstract_numbers
+    group: B
+    applies: all
+    input: abstract
+    description: 摘要里是否出现具体数字，例如样本量、效果量、准确率
+    values: [有, 没有]
+  - id: intro_moves
+    group: C
+    applies: all
+    input: introduction
+    unit: paragraph
+    description: 引言逐段语步，参照 Swales 的 CARS 模型
+    values: [建立领域, 指出缺口, 研究目标, 研究问题, 方法概述, 贡献, 论文结构]
+  - id: intro_claims
+    group: C
+    applies: all
+    input: introduction
+    unit: sentence
+    description: 引言里需要证据的论断句，以及该句是否带引用
+  - id: rq_form
+    group: C
+    applies: all
+    input: introduction
+    description: 研究问题的形式和出现位置
+    values: [显式编号, 目标陈述, 假设, 没有]
+  - id: related_organization
+    group: D
+    applies: all
+    input: related
+    description: 相关工作的组织方式，以及小节数
+    values: [按主题, 按方法, 按时间, 按学科, 混合, 没有相关工作]
+  - id: related_gap
+    group: D
+    applies: all
+    input: related
+    description: 相关工作的小节结尾是否点出与本文的关系或缺口
+    values: [有, 没有, 部分]
+  - id: closest_work
+    group: D
+    applies: all
+    input: related
+    description: 是否点名最接近的已有工作，并说明区别落在哪一项
+    values: [问题, 方法, 对象, 数据, 结果, 没有]
+  - id: contributions
+    group: E
+    applies: all
+    input: introduction
+    description: 贡献陈述的位置、条数、类型和开头动词
+  - id: contribution_audience
+    group: E
+    applies: all
+    input: introduction
+    description: 贡献对应的读者
+    values: [游戏研究者, HCI研究者, 开发者或设计师, 玩家, 艺术家, 没有写明]
+  - id: method_report
+    group: F
+    applies: all
+    input: method
+    description: 按论文类型检查方法是否写到。每项取值为有、没有或部分
+  - id: results_report
+    group: G
+    applies: all
+    input: results
+    description: 按论文类型检查结果与发现的写法
+  - id: discussion_moves
+    group: H
+    applies: all
+    input: discussion
+    unit: paragraph
+    description: 讨论逐段语步
+    values: [结果总结, 与文献对话, 理论意义, 设计启示, 向游戏之外推广, 局限, 未来工作, 其他]
+  - id: named_framework
+    group: H
+    applies: all
+    input: discussion
+    description: 是否提出命名的框架、模型或概念，以及维度、定义、示意图、对比和边界
+  - id: design_implications
+    group: H
+    applies: all
+    input: discussion
+    description: 设计启示的条数，以及每条是否写明对象、条件、动作、依据，具体程度 1 到 3
+  - id: game_cases
+    group: I
+    applies: all
+    input: all_body
+    description: 研究的游戏是商业游戏、自制游戏还是泛指，以及涉及几款
+  - id: game_intro
+    group: I
+    applies: all
+    input: all_body
+    description: 如何向不玩这款游戏的读者介绍它
+  - id: game_terms
+    group: J
+    applies: all
+    input: all_body
+    description: 游戏专有术语，以及首次出现时的解释方式
+  - id: claim_strength
+    group: K
+    applies: all
+    input: discussion
+    description: 结论句的论断强度比例。强断言、中等、保守
+  - id: limitations_impact
+    group: K
+    applies: all
+    input: discussion
+    description: 局限有几条，每条是否说明对结论的影响和应对
+
+method_items:
+  EQL: [招募方式, 样本描述, 伦理审批, 数据收集方式, 分析方法及其引用, 编码人数与一致性或反思, 作者立场]
+  EQN: [实验设计, 样本量依据, 测量工具及信效度, 统计方法, 效果量和置信区间, 预注册]
+  SYS: [系统架构图, 实现细节, 可复现信息, 基线, 评估指标, 评估设置]
+  TEC: [系统架构图, 实现细节, 可复现信息, 基线, 评估指标, 评估设置]
+  DES: [设计过程的记录, 迭代次数, 作品呈现方式, 反思方法]
+  THE: [理论来源, 核心概念的定义, 案例的选择理由]
+
+# 第 3 轮加入：逐项给出有、部分、没有的分界，模型和人工按同一标准判断。
+item_definitions:
+  招募方式: 有＝写明从哪里、用什么渠道招募；部分＝只说招募了参与者
+  样本描述: 有＝人数加至少一项人口学或经验信息；部分＝只有人数
+  伦理审批: 有＝点名伦理委员会或 IRB 批准；部分＝只说获得知情同意
+  数据收集方式: 有＝写明访谈、问卷、日志等方式及时长或流程；部分＝只点名方式
+  分析方法及其引用: 有＝点名分析方法并引用出处；部分＝点名方法但没有引用
+  编码人数与一致性或反思: 有＝写明编码人数并给出一致性数值或反思过程；部分＝只写其中一项
+  作者立场: 有＝单独写明作者背景或立场；部分＝顺带一句；没有＝未提
+  实验设计: 有＝写明组间或组内及条件；部分＝只写条件
+  样本量依据: 有＝功效分析或引用依据；部分＝只给理由；没有＝未提
+  测量工具及信效度: 有＝点名量表并报告信度；部分＝点名量表但无信度
+  统计方法: 有＝点名检验方法；部分＝只说做了统计分析
+  效果量和置信区间: 有＝两者都报告；部分＝只报告其一；没有＝都没有
+  预注册: 有＝给出预注册编号或链接；没有＝未提
+  系统架构图: 有＝有图展示系统组成或流程；部分＝只有界面截图；没有＝无图
+  实现细节: 有＝写明所用技术、模型或关键参数；部分＝只点名技术
+  可复现信息: 有＝给出代码或数据链接；部分＝只给参数或说明将来公开；没有＝都没有
+  基线: 有＝和至少一个对照方法或系统做比较；没有＝未比较
+  评估指标: 有＝点名量化或质性指标；部分＝只说做了评估
+  评估设置: 有＝写明数据集、参与者或运行环境；部分＝只写其中一点
+  设计过程的记录: 有＝按阶段记录设计决策；部分＝只概述过程
+  迭代次数: 有＝写明迭代了几轮；部分＝只说做了迭代；没有＝未提
+  作品呈现方式: 有＝用图片、视频或详细描述呈现作品；部分＝只有简短文字
+  反思方法: 有＝点名反思方法，例如 RtD、注释作品集；部分＝只说做了反思
+  理论来源: 有＝点名理论并引用；部分＝只提到理论名
+  核心概念的定义: 有＝给出明确定义；部分＝只做描述
+  案例的选择理由: 有＝说明为什么选这些案例；没有＝未说明
+  论点引语分析完整: 有＝每个主题都有论点、引语和分析；部分＝部分主题缺其中一项
+  引语后有分析: 有＝引语之后一般紧跟作者解释；部分＝只有部分引语后有解释
+  与其他参与者或文献对照: 有＝把发现和其他参与者或已有文献对照；部分＝偶尔一两处
+  主题如何命名: 有＝主题名本身表达一个发现；部分＝主题名只是话题标签；没有＝没有主题
+  小样本如何定位: 有＝说明样本规模的局限并解释为何仍有价值；部分＝只提一句样本小
+  结果按研究问题或假设组织: 有＝结果小节按研究问题或假设排列；部分＝只有部分对应
+  统计报告格式: 有＝报告检验统计量、自由度和 p 值；部分＝缺其中一部分
+  技术评估与用户评估的比重: 有＝两种评估都有；部分＝只有其中一种；没有＝都没有
+  失败案例或错误分析: 有＝专门分析失败或错误案例；部分＝只提到存在错误
+  论证如何推进: 有＝按阶段、论点或案例有清楚的推进顺序；部分＝顺序不清楚
+
+results_items:
+  EQL: [论点引语分析完整, 引语后有分析, 与其他参与者或文献对照, 主题如何命名, 小样本如何定位]
+  EQN: [结果按研究问题或假设组织, 统计报告格式]
+  SYS: [技术评估与用户评估的比重, 失败案例或错误分析]
+  TEC: [技术评估与用户评估的比重, 失败案例或错误分析]
+  DES: [论证如何推进]
+  THE: [论证如何推进]

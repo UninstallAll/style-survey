@@ -1,0 +1,45 @@
+# GROBID 抽出的章节标题按顺序匹配，先匹配到的标准段生效。匹配不到的标 other，保留原标题。
+sections:
+  abstract:
+    - abstract
+  introduction:
+    - introduction
+  background_or_related_work:
+    - related work
+    - background
+    - literature
+    - prior work
+    - previous work
+  method:
+    - method
+    - methodology
+    - approach
+    - procedure
+  system_or_design:
+    - system
+    - design
+    - implementation
+    - artifact
+  results_or_findings:
+    - result
+    - finding
+    - evaluation
+    - analysis
+    - experiment
+  framework:
+    - framework
+    - model
+  discussion:
+    - discussion
+  implications:
+    - implication
+    - design implication
+  limitations:
+    - limitation
+    - threat
+  future_work:
+    - future work
+    - future direction
+  conclusion:
+    - conclusion
+    - concluding

@@ -56,6 +56,8 @@ def main() -> None:
         "有开放链接": included[included.oa_url.notna()].groupby("venue").size(),
     }).fillna(0).astype(int)
     unsure = corpus[corpus.status == "TYPE_UNSURE"].groupby(["venue", "exclude_reason"]).size().rename("篇数")
+    judged = corpus[corpus.game_related.isin(["yes", "no"])]
+    game = pd.crosstab(judged.venue, judged.game_related, margins=True, margins_name="合计") if len(judged) else None
 
     report = "\n\n".join([
         "# 阶段一检查点报告：论文清单",
@@ -64,6 +66,7 @@ def main() -> None:
         "## 各会议各年份数量\n\n" + table(counts),
         "## 收录论文的摘要与开放链接覆盖\n\n" + table(coverage),
         "## TYPE_UNSURE 明细（需人工判定）\n\n" + table(unsure.to_frame()),
+        "## CHI / UIST 游戏相关筛选\n\n" + (table(game) if game is not None else "尚未运行。"),
         NOTES.strip(),
     ])
     out = ROOT / "reports" / "stage1_report.md"

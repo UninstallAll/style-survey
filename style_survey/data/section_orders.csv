@@ -1,0 +1,166 @@
+paper_id,type_main,venue,section_order
+W4394627527,EQN,IEEE ToG,introduction > background_or_related_work > discussion
+W4396531193,SYS,IEEE ToG,background_or_related_work > results_or_findings > conclusion
+W4396832049,EQN,CHI,introduction > background_or_related_work > method > results_or_findings > discussion > conclusion
+W4396832175,THE,CHI,introduction > background_or_related_work > framework > G51 > discussion > conclusion
+W4396832338,DES,CHI,introduction > background_or_related_work > method > results_or_findings > discussion
+W4396832519,EQN,CHI,introduction > background_or_related_work > method > results_or_findings > framework > discussion > limitations > conclusion
+W4396833545,EQN,CHI,introduction > background_or_related_work > method > results_or_findings > discussion > conclusion
+W4399759006,DES,IEEE ToG,introduction > background_or_related_work > conclusion
+W4399801002,TEC,IEEE ToG,introduction > background_or_related_work > results_or_findings > conclusion
+W4400361100,EQN,FDG,introduction > background_or_related_work > method > results_or_findings > discussion
+W4400361154,EQN,FDG,introduction > background_or_related_work > method > results_or_findings > discussion
+W4400361364,THE,FDG,introduction > method > system_or_design > discussion > limitations > future_work > conclusion
+W4400361433,TEC,FDG,introduction > background_or_related_work > results_or_findings > conclusion > limitations
+W4400361513,DES,FDG,introduction > background_or_related_work > system_or_design > method > results_or_findings > method > discussion > conclusion
+W4400703143,EQL,CHI PLAY,introduction > background_or_related_work > method > results_or_findings > discussion > conclusion
+W4401942437,SYS,IEEE ToG,introduction > background_or_related_work > method > framework > results_or_findings > conclusion
+W4402401780,TEC,IEEE ToG,introduction > background_or_related_work > future_work > conclusion > results_or_findings
+W4402508150,THE,IEEE ToG,introduction > limitations > conclusion
+W4403333982,SYS,UIST,introduction > background_or_related_work > discussion > conclusion > system_or_design > results_or_findings
+W4403334197,TEC,UIST,introduction > background_or_related_work > framework > results_or_findings > future_work > conclusion
+W4403424224,EQN,CHI PLAY,introduction > background_or_related_work > method > results_or_findings > discussion > conclusion
+W4403424292,SYS,CHI PLAY,results_or_findings > limitations > future_work > conclusion
+W4403443500,EQL,CHI PLAY,introduction > background_or_related_work > method > results_or_findings > discussion > limitations > conclusion
+W4404307216,TEC,IEEE ToG,introduction > background_or_related_work > results_or_findings > discussion > implications > conclusion
+W4406785335,SYS,CHI,introduction > results_or_findings > background_or_related_work > results_or_findings > system_or_design > limitations > conclusion
+W4407574806,TEC,IEEE ToG,introduction > background_or_related_work > results_or_findings > discussion > conclusion
+W4407764093,TEC,CHI,introduction > background_or_related_work > conclusion
+W4407782312,THE,IEEE ToG,introduction > method > results_or_findings > discussion > conclusion > results_or_findings
+W4408357849,TEC,IEEE ToG,background_or_related_work > method > results_or_findings > conclusion
+W4409683224,EQL,IEEE ToG,introduction > method > results_or_findings > discussion > limitations > conclusion
+W4409735405,EQL,CHI,introduction > background_or_related_work > method > results_or_findings > discussion > limitations > conclusion
+W4409736030,EQL,CHI,introduction > limitations > conclusion
+W4409762879,SYS,IEEE ToG,introduction > background_or_related_work > method > discussion > conclusion
+W4409884619,EQN,CHI,introduction > background_or_related_work > discussion > conclusion
+W4410236468,DES,FDG,introduction > background_or_related_work > method > framework > discussion > conclusion
+W4410237051,EQN,FDG,introduction > background_or_related_work > method > results_or_findings > discussion > conclusion
+W4410237400,DES,FDG,introduction > background_or_related_work > framework > method > conclusion
+W4410237453,SYS,FDG,introduction > background_or_related_work > results_or_findings > conclusion
+W4412403840,THE,IEEE ToG,introduction > background_or_related_work > method > framework > discussion > conclusion
+W4412795572,EQN,IEEE ToG,method > results_or_findings > discussion > future_work
+W4413267228,EQN,IEEE ToG,introduction > background_or_related_work > system_or_design > results_or_findings > implications > conclusion
+W4414459514,TEC,FDG,introduction > background_or_related_work > system_or_design > results_or_findings > method > limitations > conclusion
+W4414564723,SYS,UIST,introduction > background_or_related_work > system_or_design > results_or_findings > future_work > conclusion
+W4414711124,SYS,UIST,introduction > background_or_related_work > results_or_findings > discussion > conclusion
+W4414836344,EQL,CHI PLAY,background_or_related_work > limitations > system_or_design > discussion > future_work > conclusion
+W4414836377,TEC,CHI PLAY,introduction > background_or_related_work > results_or_findings > conclusion
+W4414836540,EQN,CHI PLAY,introduction > background_or_related_work > framework > background_or_related_work > results_or_findings > background_or_related_work > results_or_findings > discussion > conclusion
+W4415293225,TEC,IEEE ToG,introduction > method > results_or_findings > conclusion
+W4415306585,EQN,UIST,introduction > background_or_related_work > results_or_findings > discussion > results_or_findings
+W4415593527,TEC,IEEE ToG,introduction > background_or_related_work > results_or_findings > conclusion
+W4416286338,EQN,IEEE ToG,introduction > background_or_related_work > method > future_work
+W4417267244,SYS,UIST,introduction > background_or_related_work > discussion > conclusion
+W7123347447,TEC,IEEE ToG,introduction > method > results_or_findings > discussion
+W7124436681,EQN,IEEE ToG,method > results_or_findings > discussion > conclusion
+W7125479877,SYS,UIST,introduction > background_or_related_work > discussion > limitations > conclusion
+W7125977054,SYS,CHI,introduction > background_or_related_work > method > results_or_findings > discussion > conclusion
+W7129046071,SYS,CHI PLAY,introduction > system_or_design > method > results_or_findings > future_work > conclusion
+W7154134327,EQL,CHI,introduction > background_or_related_work > method > results_or_findings > discussion > conclusion
+W7154135131,THE,CHI,introduction > background_or_related_work > method > results_or_findings > discussion > limitations > conclusion
+W7160996843,SYS,FDG,introduction > system_or_design > results_or_findings > discussion > background_or_related_work > future_work > system_or_design
+W7162004637,TEC,FDG,introduction > framework > future_work > conclusion
+W7162772491,THE,IEEE ToG,results_or_findings > future_work
+W7164478481,TEC,IEEE ToG,introduction > background_or_related_work > method > results_or_findings > discussion > conclusion
+W7166098824,SYS,IEEE ToG,introduction > framework > results_or_findings > discussion > conclusion
+W7168300410,SYS,CHI PLAY,introduction > results_or_findings > discussion > conclusion
+W7169862224,SYS,CHI PLAY,introduction > results_or_findings > discussion > limitations > future_work
+W7171628014,EQL,FDG,introduction > method > results_or_findings > discussion > limitations > conclusion
+W7171667008,TEC,FDG,introduction > method > results_or_findings > conclusion > results_or_findings
+W7171710926,SYS,FDG,introduction > background_or_related_work > method > results_or_findings > conclusion
+W7171718856,TEC,FDG,introduction > background_or_related_work > method > results_or_findings > conclusion > results_or_findings
+W7202203020,THE,CHI PLAY,framework > implications > conclusion
+W7202395675,EQN,CHI PLAY,introduction > method > results_or_findings > discussion > conclusion
+W7214009237,EQL,IEEE ToG,introduction > method > results_or_findings > discussion > conclusion
+W7214229172,SYS,IEEE ToG,introduction > results_or_findings > discussion > conclusion
+W7221265479,EQN,CHI PLAY,introduction > background_or_related_work > method > results_or_findings > discussion > conclusion
+digra:2214,EQN,DiGRA,introduction > system_or_design > method > results_or_findings > discussion > conclusion
+digra:2215,DES,DiGRA,introduction > system_or_design > results_or_findings > discussion > conclusion
+digra:2225,DES,DiGRA,introduction > results_or_findings > conclusion > future_work
+digra:2226,THE,DiGRA,introduction > conclusion
+digra:2233,DES,DiGRA,introduction > method > conclusion
+digra:2235,EQN,DiGRA,introduction > results_or_findings > discussion
+digra:2238,THE,DiGRA,introduction > conclusion
+digra:2248,THE,DiGRA,introduction > 5 > results_or_findings > method > system_or_design > 16 > 19 > discussion > conclusion
+digra:2423,SYS,DiGRA,introduction > background_or_related_work > system_or_design > results_or_findings > discussion > conclusion
+digra:2424,THE,DiGRA,introduction > method > conclusion
+digra:2426,DES,DiGRA,introduction > system_or_design > discussion > system_or_design > future_work
+digra:2431,THE,DiGRA,introduction > conclusion
+digra:2432,EQN,DiGRA,background_or_related_work > method > results_or_findings
+digra:2434,EQN,DiGRA,introduction > background_or_related_work > method > results_or_findings > discussion > future_work > conclusion
+digra:2435,EQN,DiGRA,introduction > results_or_findings > discussion > conclusion
+digra:2441,TEC,DiGRA,introduction
+digra:2445,TEC,DiGRA,introduction > background_or_related_work > method > discussion > conclusion
+digra:2446,EQN,DiGRA,introduction > background_or_related_work > results_or_findings > discussion > limitations > conclusion
+digra:2447,EQN,DiGRA,introduction > results_or_findings > discussion
+digra:2453,EQL,DiGRA,introduction > background_or_related_work > method > implications > conclusion
+digra:2459,DES,DiGRA,introduction > method > results_or_findings > conclusion
+digra:2460,DES,DiGRA,introduction > results_or_findings > discussion
+digra:2466,EQN,DiGRA,introduction > method > results_or_findings
+digra:2469,EQN,DiGRA,introduction > method > results_or_findings > discussion > conclusion
+digra:2475,DES,DiGRA,introduction > background_or_related_work > method
+digra:2488,DES,DiGRA,introduction > system_or_design
+digra:2688,SYS,DiGRA,introduction > background_or_related_work > method > system_or_design > discussion > conclusion
+digra:2803,THE,DiGRA,introduction > method > framework > method > conclusion
+digra:2814,EQL,DiGRA,introduction > background_or_related_work > method > results_or_findings > conclusion
+digra:2816,SYS,DiGRA,introduction > system_or_design > results_or_findings > discussion > conclusion
+digra:2821,EQL,DiGRA,introduction > conclusion
+digra:2822,DES,DiGRA,
+digra:2827,THE,DiGRA,
+digra:2833,EQL,DiGRA,introduction > discussion > conclusion
+digra:2834,THE,DiGRA,introduction > method > discussion > conclusion
+digra:2837,SYS,DiGRA,introduction > framework > conclusion
+digra:2842,EQL,DiGRA,introduction > method > conclusion
+digra:2848,EQN,DiGRA,background_or_related_work > method > results_or_findings
+digra:2852,EQL,DiGRA,introduction > method > discussion
+digra:2855,EQL,DiGRA,introduction > results_or_findings
+digra:2859,DES,DiGRA,introduction > method > system_or_design > conclusion
+digra:2860,EQL,DiGRA,introduction > method > results_or_findings > discussion
+digra:2862,EQL,DiGRA,introduction > framework > method > conclusion
+digra:2863,THE,DiGRA,introduction > conclusion
+digra:2866,EQL,DiGRA,introduction > background_or_related_work > method > results_or_findings > discussion > conclusion
+digra:3124,THE,DiGRA,introduction > results_or_findings > conclusion
+isea2024:043,DES,ISEA,introduction > system_or_design > conclusion
+isea2024:049,THE,ISEA,introduction > system_or_design
+isea2024:058,THE,ISEA,introduction
+isea2024:064,EQL,ISEA,introduction > conclusion
+isea2024:068,DES,ISEA,introduction > background_or_related_work > method > results_or_findings > discussion > limitations > future_work > conclusion
+isea2024:069,TEC,ISEA,introduction > background_or_related_work > results_or_findings > discussion > conclusion
+isea2024:070,SYS,ISEA,introduction > framework > results_or_findings > method > results_or_findings > system_or_design > future_work
+isea2024:080,THE,ISEA,introduction > conclusion
+isea2024:082,THE,ISEA,introduction > method > conclusion
+isea2024:083,EQL,ISEA,introduction > method > results_or_findings > discussion > conclusion > introduction
+isea2024:089,EQL,ISEA,conclusion
+isea2024:093,THE,ISEA,introduction > Telematic > conclusion
+isea2024:097,SYS,ISEA,introduction > system_or_design > method > conclusion
+isea2024:098,TEC,ISEA,introduction > method > results_or_findings
+isea2024:099,EQL,ISEA,introduction > background_or_related_work > method > results_or_findings > method > discussion > conclusion
+isea2024:102,EQL,ISEA,introduction > discussion > conclusion
+isea2024:106,EQL,ISEA,introduction > conclusion
+isea2024:111,EQN,ISEA,introduction > background_or_related_work > system_or_design > method > results_or_findings > discussion > conclusion
+isea2024:112,DES,ISEA,introduction > background_or_related_work > discussion > future_work
+isea2024:113,SYS,ISEA,introduction > background_or_related_work > method > system_or_design > results_or_findings > discussion > system_or_design > limitations > conclusion
+isea2024:114,DES,ISEA,introduction > discussion > implications > conclusion
+isea2024:115,SYS,ISEA,introduction > framework > system_or_design > conclusion
+isea2024:118,DES,ISEA,introduction > method > background_or_related_work > discussion > future_work
+isea2025:007,THE,ISEA,introduction > conclusion
+isea2025:012,SYS,ISEA,introduction > background_or_related_work > conclusion
+isea2025:015,EQL,ISEA,introduction
+isea2025:016,SYS,ISEA,introduction > background_or_related_work > method > results_or_findings > discussion > conclusion
+isea2025:017,THE,ISEA,conclusion
+isea2025:022,SYS,ISEA,introduction > system_or_design > results_or_findings > limitations > conclusion
+isea2025:030,THE,ISEA,introduction > method > discussion > conclusion
+isea2025:032,DES,ISEA,introduction
+isea2025:034,DES,ISEA,introduction > background_or_related_work > system_or_design > framework > conclusion
+isea2025:044,TEC,ISEA,introduction > system_or_design > conclusion
+isea2025:047,DES,ISEA,introduction > background_or_related_work > conclusion
+isea2025:059,EQL,ISEA,introduction > conclusion
+isea2025:064,SYS,ISEA,background_or_related_work > conclusion
+isea2025:067,SYS,ISEA,introduction > background_or_related_work > system_or_design > future_work > conclusion
+isea2025:074,DES,ISEA,introduction > method > discussion > conclusion
+isea2025:084,DES,ISEA,introduction > system_or_design > method > system_or_design > discussion > conclusion
+isea2025:090,THE,ISEA,method > conclusion
+isea2025:093,SYS,ISEA,introduction > background_or_related_work > method > system_or_design > results_or_findings > limitations > discussion > results_or_findings > conclusion
+isea2025:104,EQL,ISEA,introduction > method > results_or_findings > discussion > conclusion
+isea2025:114,THE,ISEA,introduction > conclusion
+isea2025:124,EQL,ISEA,introduction > background_or_related_work > discussion
